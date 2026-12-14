@@ -1,5 +1,3 @@
-# Part 3 of 3: Robustness, confidence, plots, explainability, subgroups, the input/output system and the summary (Sections 14-22)
-
 Part of the **DengueCheck** notebook, split into three parts:
 
 | Part | Notebook | Contents |
